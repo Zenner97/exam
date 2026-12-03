@@ -4272,8 +4272,408 @@ window.PRACTICE = [
     "points": 2,
     "text": "Work-life balance\n\nElena has worked as a fundraiser for an international charity for ten years. Her main aim has always been to help people in need, and she has always found her job rewarding and worthwhile. A few years ago, however, her work-life balance became a serious problem.\n\nAt first, the job seemed very glamorous. She traveled abroad to meet sponsors, went to a series of big events and did a lot of networking. Her days were varied: there was a great variety of tasks, from writing an application for a government grant to leading negotiations with rich companies. Her results were excellent, and after only two years she received recognition from her managers and a promotion.\n\nThe new position was much more demanding. She often worked twelve hours a day, and the conditions were terrible. Elena found the situation depressing and stressful. Even at home, life became dull and routine. She was always too tired to do anything fun with her friends, and she missed her sister's wedding. Her family got the impression that work was more important to her than they were.\n\nThings began to change when the charity hired a consultant to study how its employees worked. The consultant estimated that most people worked about fifteen hours a week more than their contracts required. Because of this, the charity launched a new recruitment campaign so that the workload could be shared more fairly. Elena also joined a programme of professional development. Last month she was an attendee at a conference on work-life balance, and she found it challenging, but very useful.\n\nSince the conference, Elena has changed her daily routine completely. She has finished work at six o'clock every day this month, and at weekends she has done the maintenance of her small garden and has cooked with friends. Last week she said, \"I love my job, but it is not my whole life.\"",
     "instruction": "Are the following statements true, false or not given according to the information above? Suggested keys; ambiguous items 3, 7 and 9 accept two interpretations."
+  },
+  {
+    "id": "ad3",
+    "title": "Advertising — Exercise 3",
+    "topic": "Vocabulary",
+    "source": "Students advert.docx, p.3",
+    "q": [
+      {
+        "p": "evoke positive memories",
+        "a": [
+          "to make someone remember pleasant experiences"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      },
+      {
+        "p": "mimic",
+        "a": [
+          "to copy someone’s behavior, movements, or expressions"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      },
+      {
+        "p": "prime",
+        "a": [
+          "to make someone ready to think or react in a particular way"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      },
+      {
+        "p": "ambiguous",
+        "a": [
+          "unclear or open to more than one interpretation"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      },
+      {
+        "p": "endorsement",
+        "a": [
+          "public support for a product, usually from a famous person"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      },
+      {
+        "p": "testimonial",
+        "a": [
+          "a statement from a customer about their experience with a product"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      },
+      {
+        "p": "brainwash",
+        "a": [
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ],
+        "o": [
+          "to make someone remember pleasant experiences",
+          "to copy someone’s behavior, movements, or expressions",
+          "to make someone ready to think or react in a particular way",
+          "unclear or open to more than one interpretation",
+          "public support for a product, usually from a famous person",
+          "a statement from a customer about their experience with a product",
+          "to influence someone’s beliefs so strongly that they stop thinking independently"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ad4",
+    "title": "Advertising — Exercise 4",
+    "topic": "Vocabulary",
+    "source": "Students advert.docx, p.4",
+    "q": [
+      {
+        "p": "Advertisers sometimes make deliberately ___ claims. A company might say that its product is “better” without explaining exactly why.",
+        "a": [
+          "ambiguous"
+        ]
+      },
+      {
+        "p": "Another technique is to ___ consumers by showing a high price before introducing a cheaper product.",
+        "a": [
+          "prime"
+        ]
+      },
+      {
+        "p": "Advertisers also know that people tend to ___ the expressions of people they see, so happy faces are common in commercials.",
+        "a": [
+          "mimic"
+        ]
+      },
+      {
+        "p": "A celebrity's ___ can make a product seem more attractive.",
+        "a": [
+          "endorsement"
+        ]
+      },
+      {
+        "p": "While an ordinary customer's ___ can make it seem trustworthy.",
+        "a": [
+          "testimonial"
+        ]
+      },
+      {
+        "p": "An advertisement may show a family having dinner together to ___.",
+        "a": [
+          "evoke positive memories"
+        ]
+      },
+      {
+        "p": "Some people even argue that advertising can ___ people by repeatedly influencing the way they think about a product.",
+        "a": [
+          "brainwash"
+        ]
+      }
+    ],
+    "instruction": "Complete the text with appropriate words from memory."
+  },
+  {
+    "id": "ad5",
+    "title": "Advertising — Exercise 5",
+    "topic": "Vocabulary",
+    "source": "Students advert.docx, p.4",
+    "q": [
+      {
+        "p": "The advertisement uses old family photos to ___.",
+        "a": [
+          "evoke positive memories"
+        ],
+        "o": [
+          "evoke positive memories",
+          "prime",
+          "mimic"
+        ]
+      },
+      {
+        "p": "The actor smiles, and the people watching the commercial naturally ___ his expression.",
+        "a": [
+          "mimic"
+        ],
+        "o": [
+          "endorse",
+          "mimic",
+          "brainwash"
+        ]
+      },
+      {
+        "p": "Showing an expensive product first can ___ customers to accept a lower price.",
+        "a": [
+          "prime"
+        ],
+        "o": [
+          "prime",
+          "testify",
+          "evoke"
+        ]
+      },
+      {
+        "p": "The slogan “Experience more” is quite ___ because we don't know what “more” means.",
+        "a": [
+          "ambiguous"
+        ],
+        "o": [
+          "ambiguous",
+          "testimonial",
+          "positive"
+        ]
+      },
+      {
+        "p": "The company paid a famous athlete to publicly recommend its product. This is a celebrity ___.",
+        "a": [
+          "endorsement"
+        ],
+        "o": [
+          "endorsement",
+          "testimonial",
+          "mimic"
+        ]
+      },
+      {
+        "p": "“I bought this product last year, and it completely changed my life” is an example of a ___.",
+        "a": [
+          "testimonial"
+        ],
+        "o": [
+          "testimonial",
+          "endorsement",
+          "ambiguous claim"
+        ]
+      },
+      {
+        "p": "Repeatedly telling people that they need a product could be described as an attempt to ___ them.",
+        "a": [
+          "brainwash"
+        ],
+        "o": [
+          "brainwash",
+          "prime",
+          "mimic"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hotelreview",
+    "title": "Hotel reviews — Exercise 1",
+    "topic": "Vocabulary",
+    "source": "Practice File Unit 3 screenshot",
+    "q": [
+      {
+        "p": "Its (1) ___ are second to none.",
+        "a": [
+          "facilities"
+        ]
+      },
+      {
+        "p": "It has ten meeting rooms, two of which are big enough to be used as (2) ___ halls.",
+        "a": [
+          "exhibition",
+          "conference"
+        ]
+      },
+      {
+        "p": "The hotel can also organize events such as guided (3) ___ around the town centre.",
+        "a": [
+          "excursions",
+          "tours"
+        ]
+      },
+      {
+        "p": "For conference (4) ___ and hotel guests.",
+        "a": [
+          "delegates"
+        ]
+      },
+      {
+        "p": "Hotel guests who enjoy a bit of (5) ___.",
+        "a": [
+          "sightseeing"
+        ]
+      },
+      {
+        "p": "The four-star restaurant serves regional (6) ___ every evening.",
+        "a": [
+          "specialities",
+          "specialties"
+        ]
+      },
+      {
+        "p": "All in all, this is a top-class (7) ___ for business and for pleasure.",
+        "a": [
+          "venue"
+        ]
+      }
+    ],
+    "instruction": "Complete the review. Suggested keys, including alternatives where context permits. The crossword is in the original screenshot."
+  },
+  {
+    "id": "day1headings",
+    "title": "Work-life balance — Exercise 2",
+    "topic": "Reading",
+    "source": "Day 1, pp.1–2",
+    "q": [
+      {
+        "p": "The company operates a system of flexitime. All employees must be at work during the core hours ...",
+        "a": [
+          "Working hours"
+        ],
+        "o": [
+          "Family and health",
+          "Working hours",
+          "Holiday"
+        ]
+      },
+      {
+        "p": "Full-time employees receive 25 working days' holiday ...",
+        "a": [
+          "Holiday"
+        ],
+        "o": [
+          "Family and health",
+          "Working hours",
+          "Holiday"
+        ]
+      },
+      {
+        "p": "Expectant mothers can take up to 52 weeks' maternity leave ...",
+        "a": [
+          "Family and health"
+        ],
+        "o": [
+          "Family and health",
+          "Working hours",
+          "Holiday"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "day5short2",
+    "title": "Short answers — Exercise 2",
+    "topic": "Communication",
+    "source": "Day 5, p.3",
+    "q": [
+      {
+        "p": "Yes, I am.",
+        "a": [
+          "In fact, the whole project is ahead of schedule now."
+        ],
+        "o": [
+          "In fact, the whole project is ahead of schedule now.",
+          "Sorry, but I've been really busy this week.",
+          "I'll come to your office right now.",
+          "I sent it two minutes ago."
+        ]
+      },
+      {
+        "p": "Yes, I did.",
+        "a": [
+          "I sent it two minutes ago."
+        ],
+        "o": [
+          "In fact, the whole project is ahead of schedule now.",
+          "Sorry, but I've been really busy this week.",
+          "I'll come to your office right now.",
+          "I sent it two minutes ago."
+        ]
+      },
+      {
+        "p": "No, not yet.",
+        "a": [
+          "Sorry, but I've been really busy this week."
+        ],
+        "o": [
+          "In fact, the whole project is ahead of schedule now.",
+          "Sorry, but I've been really busy this week.",
+          "I'll come to your office right now.",
+          "I sent it two minutes ago."
+        ]
+      },
+      {
+        "p": "Yes, OK.",
+        "a": [
+          "I'll come to your office right now."
+        ],
+        "o": [
+          "In fact, the whole project is ahead of schedule now.",
+          "Sorry, but I've been really busy this week.",
+          "I'll come to your office right now.",
+          "I sent it two minutes ago."
+        ]
+      }
+    ]
   }
 ];
-window.VOCAB = [["flexitime","гибкий график"],["core hours","обязательные рабочие часы"],["paid overtime","оплачиваемая сверхурочная работа"],["home-working","работа из дома"],["annual leave","ежегодный отпуск"],["additional leave","дополнительный отпуск"],["statutory pay","выплата по закону"],["unpaid leave","неоплачиваемый отпуск"],["paternity leave","отпуск по уходу за ребёнком для отца"],["maternity leave","декретный отпуск"],["sick leave","больничный"],["full pay","полная оплата"],["work-life balance","баланс работы и личной жизни"],["medical certificate","медицинская справка"],["resources","ресурсы"],["allocate resources","распределять ресурсы"],["schedule","график"],["update","обновлённая информация"],["budget","бюджет"],["deadline","крайний срок"],["teamwork","командная работа"],["skills","навыки"],["delegate tasks","делегировать задачи"],["fall behind schedule","отставать от графика"],["catch up","наверстать"],["meet the deadline","уложиться в срок"],["stay within budget","уложиться в бюджет"],["on track","по плану"],["track progress","отслеживать прогресс"],["feedback","обратная связь"],["supplier","поставщик"],["retailer","розничный продавец"],["wholesaler","оптовый продавец"],["manufacturer","производитель"],["entrepreneur","предприниматель"],["partner","партнёр"],["customer","клиент"],["competitor","конкурент"],["make a profit","получать прибыль"],["make a loss","нести убытки"],["pay wages","платить зарплату"],["charge high prices","назначать высокие цены"],["market research","исследование рынка"],["set up a business","открыть бизнес"],["take out a loan","взять кредит"],["cash flow","денежный поток"],["board of directors","совет директоров"],["physical store","физический магазин"],["proposal","предложение"],["headquarters","штаб-квартира"],["be based in","располагаться в"],["display case","витрина"],["family-owned business","семейный бизнес"],["diverse background","разнообразный опыт"],["sectors","отрасли"],["campaigners","активисты"],["perspective","точка зрения"],["a global network","глобальная сеть"],["go crazy with loneliness","сходить с ума от одиночества"],["fight-or-flight response","реакция бей или беги"],["venomous snake","ядовитая змея"],["hypothalamus","гипоталамус"],["pituitary gland","гипофиз"],["adrenal glands","надпочечники"],["adrenaline","адреналин"],["cortisol","кортизол"],["chronic stress","хронический стресс"],["brain fog","туман в голове"],["sleeplessness","бессонница"],["digestive issues","проблемы пищеварения"],["oxytocin","окситоцин"],["dampen","ослаблять"],["rhetorical question","риторический вопрос"],["celebrity endorsement","рекомендация знаменитости"],["weasel claim","уклончивое рекламное утверждение"],["unfinished claim","незавершённое утверждение"],["evoke positive memories","вызывать положительные воспоминания"],["mimic","подражать"],["prime","предварительно настроить"],["ambiguous","неоднозначный"],["target audience","целевая аудитория"],["goal","цель"],["aim","намерение"],["objective","конкретная задача"],["purpose","предназначение"],["target","целевой показатель"],["meet a target","достичь целевого показателя"],["pick someone up","забрать кого-либо"],["drop someone off","подвезти и высадить"],["freshen up","привести себя в порядок"],["show someone around","показать место"],["meet up with","встретиться с"],["check in","зарегистрироваться"],["eat out","есть вне дома"],["look around","осмотреться"],["facilities","удобства и оборудование"],["delegates","делегаты"],["auditorium","аудитория"],["venue","место проведения"],["excursion","экскурсия"],["exhibition","выставка"],["speciality","фирменное блюдо"],["sightseeing","осмотр достопримечательностей"],["hospitality","гостеприимство"],["mediocre","посредственный"],["ethics and values","этика и ценности"],["disciplined","дисциплинированный"],["power distance","дистанция власти"],["bribes","взятки"],["behaviour","поведение"],["norms","нормы"],["save face","сохранить лицо"],["user-friendly","удобный для пользователя"],["accurate","точный"],["secure","безопасный"],["high-quality","высококачественный"],["useful","полезный"],["up-to-date","актуальный"],["time-consuming","трудоёмкий"],["efficient","эффективный"],["assignment","задание"],["department","отдел"],["employee","сотрудник"],["accomplished","опытный и успешный"],["environmentally-friendly","экологичный"],["sustainable","устойчивый"],["rewarding","приносящий удовлетворение"],["worthwhile","стоящий"],["fundraiser","специалист по сбору средств"],["charity","благотворительная организация"],["recognition","признание"],["promotion","повышение"],["workload","рабочая нагрузка"],["recruitment campaign","кампания по найму"],["attendee","участник"],["maintenance","обслуживание"],["regarding","касательно"],["enclose","прилагать"],["RSVP","просьба ответить на приглашение"],["ASAP","как можно скорее"],["TBA","будет объявлено"],["FYI","к вашему сведению"],["ETA","расчётное время прибытия"]];
+window.VOCAB = [["flexitime","гибкий график"],["core hours","обязательные рабочие часы"],["paid overtime","оплачиваемая сверхурочная работа"],["home-working","работа из дома"],["annual leave","ежегодный отпуск"],["additional leave","дополнительный отпуск"],["statutory pay","выплата по закону"],["unpaid leave","неоплачиваемый отпуск"],["paternity leave","отпуск по уходу за ребёнком для отца"],["maternity leave","декретный отпуск"],["sick leave","больничный"],["full pay","полная оплата"],["work-life balance","баланс работы и личной жизни"],["medical certificate","медицинская справка"],["resources","ресурсы"],["allocate resources","распределять ресурсы"],["schedule","график"],["update","обновлённая информация"],["budget","бюджет"],["deadline","крайний срок"],["teamwork","командная работа"],["skills","навыки"],["delegate tasks","делегировать задачи"],["fall behind schedule","отставать от графика"],["catch up","наверстать"],["meet the deadline","уложиться в срок"],["stay within budget","уложиться в бюджет"],["on track","по плану"],["track progress","отслеживать прогресс"],["feedback","обратная связь"],["supplier","поставщик"],["retailer","розничный продавец"],["wholesaler","оптовый продавец"],["manufacturer","производитель"],["entrepreneur","предприниматель"],["partner","партнёр"],["customer","клиент"],["competitor","конкурент"],["make a profit","получать прибыль"],["make a loss","нести убытки"],["pay wages","платить зарплату"],["charge high prices","назначать высокие цены"],["market research","исследование рынка"],["set up a business","открыть бизнес"],["take out a loan","взять кредит"],["cash flow","денежный поток"],["board of directors","совет директоров"],["physical store","физический магазин"],["proposal","предложение"],["headquarters","штаб-квартира"],["be based in","располагаться в"],["display case","витрина"],["family-owned business","семейный бизнес"],["diverse background","разнообразный опыт"],["sectors","отрасли"],["campaigners","активисты"],["perspective","точка зрения"],["a global network","глобальная сеть"],["go crazy with loneliness","сходить с ума от одиночества"],["fight-or-flight response","реакция бей или беги"],["venomous snake","ядовитая змея"],["hypothalamus","гипоталамус"],["pituitary gland","гипофиз"],["adrenal glands","надпочечники"],["adrenaline","адреналин"],["cortisol","кортизол"],["chronic stress","хронический стресс"],["brain fog","туман в голове"],["sleeplessness","бессонница"],["digestive issues","проблемы пищеварения"],["oxytocin","окситоцин"],["dampen","ослаблять"],["rhetorical question","риторический вопрос"],["celebrity endorsement","рекомендация знаменитости"],["weasel claim","уклончивое рекламное утверждение"],["unfinished claim","незавершённое утверждение"],["evoke positive memories","вызывать положительные воспоминания"],["mimic","подражать"],["prime","предварительно настроить"],["ambiguous","неоднозначный"],["target audience","целевая аудитория"],["goal","цель"],["aim","намерение"],["objective","конкретная задача"],["purpose","предназначение"],["target","целевой показатель"],["meet a target","достичь целевого показателя"],["pick someone up","забрать кого-либо"],["drop someone off","подвезти и высадить"],["freshen up","привести себя в порядок"],["show someone around","показать место"],["meet up with","встретиться с"],["check in","зарегистрироваться"],["eat out","есть вне дома"],["look around","осмотреться"],["facilities","удобства и оборудование"],["delegates","делегаты"],["auditorium","аудитория"],["venue","место проведения"],["excursion","экскурсия"],["exhibition","выставка"],["speciality","фирменное блюдо"],["sightseeing","осмотр достопримечательностей"],["hospitality","гостеприимство"],["mediocre","посредственный"],["ethics and values","этика и ценности"],["disciplined","дисциплинированный"],["power distance","дистанция власти"],["bribes","взятки"],["behaviour","поведение"],["norms","нормы"],["save face","сохранить лицо"],["user-friendly","удобный для пользователя"],["accurate","точный"],["secure","безопасный"],["high-quality","высококачественный"],["useful","полезный"],["up-to-date","актуальный"],["time-consuming","трудоёмкий"],["efficient","эффективный"],["assignment","задание"],["department","отдел"],["employee","сотрудник"],["accomplished","опытный и успешный"],["environmentally-friendly","экологичный"],["sustainable","устойчивый"],["rewarding","приносящий удовлетворение"],["worthwhile","стоящий"],["fundraiser","специалист по сбору средств"],["charity","благотворительная организация"],["recognition","признание"],["promotion","повышение"],["workload","рабочая нагрузка"],["recruitment campaign","кампания по найму"],["attendee","участник"],["maintenance","обслуживание"],["regarding","касательно"],["enclose","прилагать"],["RSVP","просьба ответить на приглашение"],["ASAP","как можно скорее"],["TBA","будет объявлено"],["FYI","к вашему сведению"],["ETA","расчётное время прибытия"],["testimonial","отзыв клиента"],["brainwash","промывать мозги"],["endorsement","публичная рекомендация"],["hospitality","гостеприимство"]];
 window.CONDITIONALS = [["If employees work overtime, they get tired.","Если сотрудники работают сверхурочно, они устают."],["If we meet the deadline, we will receive a bonus.","Если мы уложимся в срок, мы получим бонус."],["If we reduce costs, we will stay within budget.","Если мы сократим расходы, мы уложимся в бюджет."],["If I had more time, I would improve my management skills.","Если бы у меня было больше времени, я бы улучшил свои управленческие навыки."],["If we had more resources, we would expand our business.","Если бы у нас было больше ресурсов, мы бы расширили бизнес."],["If the manager had delegated the tasks, we would have finished on time.","Если бы руководитель делегировал задачи, мы бы закончили вовремя."],["If they had checked the schedule, they would not have missed the deadline.","Если бы они проверили график, они бы не пропустили крайний срок."],["If we had hired more employees, we would not be behind schedule now.","Если бы мы наняли больше сотрудников, сейчас мы бы не отставали от графика."],["If I were more organised, I would not have missed yesterday's meeting.","Если бы я был более организованным, я бы не пропустил вчерашнюю встречу."],["If the supplier does not deliver the equipment, we will need a Plan B.","Если поставщик не доставит оборудование, нам понадобится план Б."],["If I were you, I would take annual leave.","На твоём месте я бы взял ежегодный отпуск."],["If we had booked the venue earlier, we would have saved money.","Если бы мы забронировали площадку раньше, мы бы сэкономили деньги."]];
-window.SPEAKING = [["Work-life balance","Do you plan to take unpaid leave at any time in the next three years?"],["Projects","How do you control a limited budget in a project?"],["Work-life balance","What is work-life balance?"],["Work-life balance","Is there a ‘long-hours’ working culture in your country?"],["Work-life balance","Why should employers care about their employees’ work-life balance?"],["Work-life balance","Do you think these terms and conditions provide a good work-life balance for employees? Why/Why not?"],["Work-life balance","How difficult is it to balance your current job with your home-life?"],["Work-life balance","Do you like working at the same times every day?"],["Work-life balance","Do you often stay late to finish what you are working on, or do you leave it until the next day?"],["Work-life balance","Would you like to manage your own working hours?"],["Projects","How often do you have meetings with people in your department or team?"],["Projects","How important is it to receive regular updates on everyone else’s work?"],["Projects","How important do you think scenario planning is for a company? Give a reason for your answer."],["Projects","What kind of things can go wrong in a plan?"],["Business","Can you name a successful business from your country?"],["Business","Can you name a business from another country which is successful in your country?"],["Business","Why do you think these businesses are so successful?"],["Business","Which are your favourite retailers?"],["Business","Name three large manufacturers."],["Business","What services can a wholesaler offer a retailer?"],["Business","Give an example of good/bad customer service you have experienced."],["Business","What problems can a business have with its suppliers?"],["Business","Can you name a famous entrepreneur?"],["Business","If you started a business, who would your partner be? Why?"],["Company profile","What are the similarities and differences between Glasbau Hahn and your company?"],["Company profile","Do clients buy from your company because of price, quality or other decision factors?"],["Cultural communication","When you travel abroad, what is one of the first differences you tend to notice?"],["Cultural communication","If you heard someone say ‘It’s not too bad’, what would you think it means?"],["Cultural communication","If you made a mistake in your company, how would your manager discuss this with you?"],["Services & Systems","Would you be interested in these apps? Do you already use something similar? Why/Why not?"],["Services & Systems","What types of software and online systems does your company use? How do they help your work?"],["Advertising","Where do you usually discover new products or services?"],["Advertising","Which of the magical words from the article still sound persuasive today?"],["Advertising","What products, services, events, or digital content could someone in your profession offer?"],["Meet the Expert","What are the advantages of teaching people to cook in their own homes?"],["Meet the Expert","What do you think a mobile home-cooking business is?"],["Meet the Expert","How is running a restaurant different from running a mobile home-cooking business?"],["Meet the Expert","Why do you think Teresa wanted to start her own business?"],["Stress","Which two specific situations from our evolutionary past does the author give as examples of threats that shaped the fight-or-flight response?"],["Stress","What happens to our perception of time at the moment the response is triggered?"],["Stress","List the three glands of the HPA-axis in the correct order."],["Stress","Which two stress hormones are released, and what effects do they produce?"],["Stress","Give an example of a situation in which the stress response is useful, other than dodging a car."],["Stress","Why does the HPA-axis become more reactive during the teenage years?"],["Stress","How many minutes are stress hormones normally released after a stressful event?"],["Stress","What happens to the HPA-axis under repeated or persistent stressors?"],["Stress","Name four health problems that chronic stress can lead to."],["Stress","How is oxytocin connected to reduced stress?"],["Writing","Write a business letter (130–160 words) in response to Prompt 1 (HR Dept.) in Business Letter (Intermediate). Answer all four questions about annual leave, paternity leave, overtime and sick leave."],["Writing","Write a business letter (130–160 words) in response to Prompt 2 (project update). Answer all points about RSVP, catering, supplier, contract, budget and deadline."]];
+window.SPEAKING = [["Work-life balance","Do you plan to take unpaid leave at any time in the next three years?"],["Projects","How do you control a limited budget in a project?"],["Work-life balance","What is work-life balance?"],["Work-life balance","Is there a ‘long-hours’ working culture in your country?"],["Work-life balance","Why should employers care about their employees’ work-life balance?"],["Work-life balance","Do you think these terms and conditions provide a good work-life balance for employees? Why/Why not?"],["Work-life balance","How difficult is it to balance your current job with your home-life?"],["Work-life balance","Do you like working at the same times every day?"],["Work-life balance","Do you often stay late to finish what you are working on, or do you leave it until the next day?"],["Work-life balance","Would you like to manage your own working hours?"],["Projects","How often do you have meetings with people in your department or team?"],["Projects","How important is it to receive regular updates on everyone else’s work?"],["Projects","How important do you think scenario planning is for a company? Give a reason for your answer."],["Projects","What kind of things can go wrong in a plan?"],["Business","Can you name a successful business from your country?"],["Business","Can you name a business from another country which is successful in your country?"],["Business","Why do you think these businesses are so successful?"],["Business","Which are your favourite retailers?"],["Business","Name three large manufacturers."],["Business","What services can a wholesaler offer a retailer?"],["Business","Give an example of good/bad customer service you have experienced."],["Business","What problems can a business have with its suppliers?"],["Business","Can you name a famous entrepreneur?"],["Business","If you started a business, who would your partner be? Why?"],["Company profile","What are the similarities and differences between Glasbau Hahn and your company?"],["Company profile","Do clients buy from your company because of price, quality or other decision factors?"],["Cultural communication","When you travel abroad, what is one of the first differences you tend to notice?"],["Cultural communication","If you heard someone say ‘It’s not too bad’, what would you think it means?"],["Cultural communication","If you made a mistake in your company, how would your manager discuss this with you?"],["Services & Systems","Would you be interested in these apps? Do you already use something similar? Why/Why not?"],["Services & Systems","What types of software and online systems does your company use? How do they help your work?"],["Advertising","Where do you usually discover new products or services?"],["Advertising","Which of the magical words from the article still sound persuasive today?"],["Advertising","What products, services, events, or digital content could someone in your profession offer?"],["Meet the Expert","What are the advantages of teaching people to cook in their own homes?"],["Meet the Expert","What do you think a mobile home-cooking business is?"],["Meet the Expert","How is running a restaurant different from running a mobile home-cooking business?"],["Meet the Expert","Why do you think Teresa wanted to start her own business?"],["Stress","Which two specific situations from our evolutionary past does the author give as examples of threats that shaped the fight-or-flight response?"],["Stress","What happens to our perception of time at the moment the response is triggered?"],["Stress","List the three glands of the HPA-axis in the correct order."],["Stress","Which two stress hormones are released, and what effects do they produce?"],["Stress","Give an example of a situation in which the stress response is useful, other than dodging a car."],["Stress","Why does the HPA-axis become more reactive during the teenage years?"],["Stress","How many minutes are stress hormones normally released after a stressful event?"],["Stress","What happens to the HPA-axis under repeated or persistent stressors?"],["Stress","Name four health problems that chronic stress can lead to."],["Stress","How is oxytocin connected to reduced stress?"],["Writing","Write a business letter (130–160 words) in response to Prompt 1 (HR Dept.) in Business Letter (Intermediate). Answer all four questions about annual leave, paternity leave, overtime and sick leave."],["Writing","Write a business letter (130–160 words) in response to Prompt 2 (project update). Answer all points about RSVP, catering, supplier, contract, budget and deadline."],["Work-life balance","Can I start work earlier in the day so I finish by five o'clock?"],["Work-life balance","I'd like to finish work every day at three-thirty. Is that possible?"],["Work-life balance","How long can I take for lunch?"],["Work-life balance","I worked until eight last night. Do I get paid anything extra?"],["Work-life balance","January 1st is a public holiday, but is it part of my normal holiday?"],["Work-life balance","Does everyone get the same amount of annual leave?"],["Work-life balance","My wife is having a baby next month. Can I take some time off when it's born?"],["Work-life balance","Sorry I was off sick yesterday. Do I still get paid?"],["Advertising","A chocolate commercial shows a mother and daughter baking cookies together. Identify the technique and explain how it might influence the consumer."],["Advertising","Before showing a $500 jacket, an advertisement shows a similar jacket for $1,200. Identify the technique and explain how it might influence the consumer."],["Advertising","A famous soccer player says, “I always drink this sports drink after training.” Identify the technique and explain how it might influence the consumer."],["Advertising","An advertisement says, “Our new phone gives you more.” Identify the technique and explain how it might influence the consumer."],["Advertising","A commercial shows an attractive person smiling and the people around them start smiling too. Identify the technique and explain how it might influence the consumer."],["Advertising","A company repeatedly tells consumers that they are missing out if they don't buy its product. Identify the technique and explain how it might influence the consumer."],["Advertising","Which technique do you think is most effective? Why?"],["Writing","Choose a product or service. Promote the product in a direct message or a social media post. Use as many persuasive words and phrases from the article as appropriate."],["Business","You have ten minutes to plan a business idea to start in your home town. Think about the name and location, the goods or services you will offer and your target market."],["Projects","Imagine your company wants to celebrate an important anniversary in its history with a special day of events. Prepare Plan A and Plan B."],["Summarising","Use the procedure in SUMMARISING.pdf to write a summary of an assigned article. Name the source, identify the main idea, and include key supporting points without your opinion."]];
